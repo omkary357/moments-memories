@@ -1,5 +1,7 @@
 # Moments & Milestones — React Website
 
+https://moments-memories-xi.vercel.app/
+
 A luxury event planning website built with React JS.
 
 ## ✦ Project Structure
